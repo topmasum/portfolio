@@ -10,7 +10,7 @@ export default function Activities() {
       <div className="grid gap-6 md:grid-cols-3">
         {activities.map((a, i) => {
           const card = (
-            <div className="group relative flex h-full min-h-[260px] flex-col justify-between overflow-hidden rounded-2xl border border-line bg-panel p-8 transition-colors hover:border-white/25">
+            <div className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-panel p-6 sm:p-8 md:min-h-[260px] md:justify-between transition-colors hover:border-white/25">
               <div className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-violet/20 opacity-60 blur-3xl transition-opacity duration-500 group-hover:opacity-100" />
               <div className="relative flex items-center justify-between">
                 <span className="font-mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
@@ -18,8 +18,8 @@ export default function Activities() {
                   {a.tag}
                 </span>
               </div>
-              <div className="relative mt-10">
-                <h3 className="text-3xl font-semibold leading-tight">{a.role}</h3>
+              <div className="relative mt-6 md:mt-10">
+                <h3 className="text-2xl font-semibold leading-tight sm:text-3xl">{a.role}</h3>
                 <p className="mt-1 font-serif text-xl italic text-muted">{a.org}</p>
                 {a.detail && <p className="mt-4 text-sm leading-relaxed text-muted">{a.detail}</p>}
                 {a.href && (
