@@ -6,7 +6,7 @@ export default function ProjectCard({ project, index }: { project: Project; inde
   return (
     <a
       href={`/work/${project.slug}`}
-      className="group relative flex h-[400px] w-[320px] flex-col justify-between overflow-hidden rounded-2xl border border-line bg-panel/90 p-6 text-fg backdrop-blur-sm transition-colors hover:border-white/25"
+      className="group relative flex h-[400px] w-full max-w-[320px] flex-col justify-between overflow-hidden rounded-2xl border border-line bg-panel/90 p-6 text-fg backdrop-blur-sm transition-colors hover:border-white/25"
       style={{ backfaceVisibility: "hidden", boxShadow: `0 0 60px -20px ${project.accent}` }}
     >
       {/* glow blob */}
