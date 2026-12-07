@@ -113,10 +113,11 @@ export const projects: Project[] = [
     stack: ["Flutter", "Dart", "Firebase", "Cloudinary", "Vercel"],
     highlights: [
       "One Flutter codebase for both the mobile app and the website",
-      "Products with variants across clothes, shoes, belts and caps",
+      "Shop with promo banners, category filters, search, and products with size and colour variants",
       "Visitors browse freely and only sign in (email or Google) at checkout",
       "Cash-on-delivery orders with different delivery charges inside and outside Dhaka",
-      "Admin page where the shop owner adds and updates products himself",
+      "Admin panel where the owner manages products, stock, banners and customer reviews himself",
+      "Sales analytics with monthly totals, orders, items sold and a daily sales chart",
       "Product images stored on Cloudinary; website deployed on Vercel",
     ],
     links: [
@@ -124,6 +125,17 @@ export const projects: Project[] = [
       { label: "GitHub", href: "https://github.com/topmasum/pickpick_ecommerce" },
     ],
     accent: "#ec4899",
+    logo: "/projects/pick-pick/logo.png",
+    imageLayout: "phone",
+    images: [
+      "/projects/pick-pick/1-home.webp",
+      "/projects/pick-pick/2-shoes.webp",
+      "/projects/pick-pick/3-cart.webp",
+      "/projects/pick-pick/4-analytics.webp",
+      "/projects/pick-pick/5-products.webp",
+      "/projects/pick-pick/6-banners.webp",
+      "/projects/pick-pick/7-reviews.webp",
+    ],
   },
   {
     slug: "pocket-planner",
