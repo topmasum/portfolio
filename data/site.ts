@@ -105,6 +105,27 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "pick-pick",
+    title: "Pick Pick",
+    category: "Client Project · E-commerce",
+    summary:
+      "An online shop for a clothing brand, built as a mobile app and a website from one Flutter codebase. Customers browse clothes, shoes, belts and caps and order with cash on delivery.",
+    stack: ["Flutter", "Dart", "Firebase", "Cloudinary", "Vercel"],
+    highlights: [
+      "One Flutter codebase for both the mobile app and the website",
+      "Products with variants across clothes, shoes, belts and caps",
+      "Visitors browse freely and only sign in (email or Google) at checkout",
+      "Cash-on-delivery orders with different delivery charges inside and outside Dhaka",
+      "Admin page where the shop owner adds and updates products himself",
+      "Product images stored on Cloudinary; website deployed on Vercel",
+    ],
+    links: [
+      { label: "Live site", href: "https://pickpick-kohl.vercel.app" },
+      { label: "GitHub", href: "https://github.com/topmasum/pickpick_ecommerce" },
+    ],
+    accent: "#ec4899",
+  },
+  {
     slug: "pocket-planner",
     title: "Pocket Planner",
     category: "Mobile App · Google Play",
